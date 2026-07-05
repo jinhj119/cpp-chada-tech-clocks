@@ -1,0 +1,9 @@
+.vs/
+x64/
+bin/
+obj/
+*.suo
+*.user
+*.vcxproj.user
+*.db
+*.vsidx
